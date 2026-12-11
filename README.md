@@ -21,7 +21,7 @@ series and the Galaxy F62.
 | Galaxy Note10 5G | d1x | SM-N971N |
 | Galaxy Note10+ | d2s | SM-N975F, SM-N975F/DS |
 | Galaxy Note10+ 5G | d2x | SM-N976B, SM-N976N |
-| Galaxy F62 | f62 | SM-E625F |
+| Galaxy F62 | f62 | SM-E625F (also works on the Galaxy M62, SM-M625F) |
 
 ### Tested ROMs
 
@@ -39,6 +39,8 @@ lockscreen PIN and the PIN was still accepted in the ROM afterwards.
 | Galaxy Note10+ (d2s) | LineageOS 23.2 nightly (2026-10-25) | 16 | Yes | [#3](https://github.com/Exynos982x-OrangeFox/OrangeFox_Exynos982x/issues/3) |
 | Galaxy Note10+ (d2s) | LineageOS 23.2 nightly (2026-11-15) | 16 | Yes | [#4](https://github.com/Exynos982x-OrangeFox/OrangeFox_Exynos982x/issues/4) |
 | Galaxy Note10+ 5G (d2x) | Not specified | — | Not reported | XDA |
+| Galaxy F62 (f62) | Project Infinity-X 4.2 | 17 | Yes | [#5](https://github.com/Exynos982x-OrangeFox/OrangeFox_Exynos982x/issues/5) |
+| Galaxy M62 (f62 build) | LineageOS 23.2 (2026-11-20) | 16 | Yes | [#6](https://github.com/Exynos982x-OrangeFox/OrangeFox_Exynos982x/issues/6) |
 
 Each release provides, per device:
 
@@ -144,6 +146,13 @@ adb shell dmesg > dmesg.txt
 ```
 
 ## Known issues
+
+### Brightness cannot be changed on the Galaxy F62
+
+In `R12.0_1`, the brightness slider has no effect on the F62, and the screen stays dim after being
+locked and unlocked in recovery. Fixed in the
+[`test-f62-brightness`](https://github.com/Exynos982x-OrangeFox/OrangeFox_Exynos982x/releases/tag/test-f62-brightness) build, confirmed by a tester,
+and will be in the next release. After flashing it, move the slider once.
 
 ### MTP not detected by the PC on the Galaxy Note10 (d1)
 
